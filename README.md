@@ -1,5 +1,7 @@
-# coffee-cookies-and-group-theory
-An intuitive introduction to Lie groups, Lie algebras, and their representations.
+# this is a repository with the lecture notes that I wrote down on 3 subjects, that slid into my undergrad like a wedge: quantum mechanics, group theory and quantum field theory. Allowing me to comfortably learn any other module. 
+Introduction to quantum mechanics, 
+Coffee Cookies and group theory - An intuitive introduction to Lie groups, Lie algebras, and their representations.
+Introduction to quantum field theory
 
 ## Copyright
 
