@@ -7,7 +7,7 @@ Introduction to quantum mechanics,
 
 Coffee Cookies and group theory - An intuitive introduction to Lie groups, Lie algebras, and their representations.
 
-Introduction to quantum field theory
+Introduction to quantum field theory (work in progress)
 
 ## Copyright
 
